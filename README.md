@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Barath-co/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/Barath-co/Leetcode-solutions/tree/master/0322-coin-change) |
 | [0455-assign-cookies](https://github.com/Barath-co/Leetcode-solutions/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/Barath-co/Leetcode-solutions/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/Barath-co/Leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Barath-co/Leetcode-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Barath-co/Leetcode-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Barath-co/Leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0295-find-median-from-data-stream](https://github.com/Barath-co/Leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/Barath-co/Leetcode-solutions/tree/master/0455-assign-cookies) |
+| [0506-relative-ranks](https://github.com/Barath-co/Leetcode-solutions/tree/master/0506-relative-ranks) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Barath-co/Leetcode-solutions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/Barath-co/Leetcode-solutions/tree/master/2503-maximum-number-of-points-from-grid-queries) |
 ## Heap (Priority Queue)
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Barath-co/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/Barath-co/Leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
+| [0506-relative-ranks](https://github.com/Barath-co/Leetcode-solutions/tree/master/0506-relative-ranks) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Barath-co/Leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1046-last-stone-weight](https://github.com/Barath-co/Leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/Barath-co/Leetcode-solutions/tree/master/2503-maximum-number-of-points-from-grid-queries) |
