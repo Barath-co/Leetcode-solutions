@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Barath-co/Leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Barath-co/Leetcode-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Barath-co/Leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Barath-co/Leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## DP on Trees
 |  |
 | ------- |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/Barath-co/Leetcode-solutions/tree/master/0071-simplify-path) |
 | [2810-faulty-keyboard](https://github.com/Barath-co/Leetcode-solutions/tree/master/2810-faulty-keyboard) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Barath-co/Leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Barath-co/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Barath-co/Leetcode-solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/Barath-co/Leetcode-solutions/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2810-faulty-keyboard](https://github.com/Barath-co/Leetcode-solutions/tree/master/2810-faulty-keyboard) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Barath-co/Leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
